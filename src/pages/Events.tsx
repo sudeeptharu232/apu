@@ -107,7 +107,7 @@ const Events = () => {
                   <div className="flex items-center text-gray-600">
                     <Calendar size={16} className="mr-2" />
                     <span className="text-sm">{event.date}</span>
-                    {event.time && <span className="text-sm ml-2">• {event.time}</span>}
+                    {(event as any).time && <span className="text-sm ml-2">• {(event as any).time}</span>}
                   </div>
                   <div className="flex items-center text-gray-600">
                     <MapPin size={16} className="mr-2" />
